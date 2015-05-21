@@ -1,11 +1,11 @@
 #Tables
 
 ###xml_sweep
-id (autoincrement, primary key) 
-scrape_time (time scraped) 
-xml_string (the entire string) 
-time  (from xml)
-response_code  (from xml)
+id (autoincrement, primary key)  
+scrape_time (time scraped)  
+xml_string (the entire string)  
+time (from xml)  
+response_code (from xml)  
 
 ###xml_scrape
 id (autoincrement, primary key)  
