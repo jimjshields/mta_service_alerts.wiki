@@ -1,4 +1,4 @@
-As this is an evolving project, we can use this space for general ideas about data structure(s), organization, use cases, and any other items we think may be useful.
+As this is an evolving project, we can use this space for general ideas about data structure(s), organization, use cases, and any other items we think may be useful. Once we decide to actually go forward with an idea (like a new table), would suggest moving it to the appropriate wiki page for that item.
 
 # Use Cases
 - _QueryAlertsByStation_  
