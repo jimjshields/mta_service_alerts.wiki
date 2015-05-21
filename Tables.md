@@ -21,7 +21,7 @@ text
 status_date  
 status_time  
 
-Later, when parsing:
+Later, when parsing:  
 affected_lines  
 affected_stations  
 delay_type  
